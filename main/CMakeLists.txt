@@ -1,0 +1,1 @@
+idf_component_register(SRCS "test_main.c" INCLUDE_DIRS "." PRIV_REQUIRES unity zb_logic)   # main uses Unity and your zb_logic component

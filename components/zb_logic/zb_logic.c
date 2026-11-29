@@ -9,7 +9,7 @@ int32_t zb_hx711_sign_extend(uint32_t raw24)            // HX711 gives 24 bits; 
 
 float zb_hx711_units(int32_t avg, int32_t offset, float scale) { return (float)(avg - offset) / scale; }   // (reading - tare) / counts-per-gram
 
-float zb_sonar_cm(int64_t echo_us) { return (float)echo_us / 58.0f; }   // HC-SR04: 58 us of echo per cm
+float zb_sonar_cm(int64_t echo_us) { return (float)echo_us / 29f; }   // HC-SR04: 58 us of echo per cm
 
 uint8_t zb_mcp_reg(uint8_t port, uint8_t reg) { return (uint8_t)((port << 4) | reg); }   // BANK=1 address: port B adds 0x10
 
